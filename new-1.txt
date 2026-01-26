@@ -1,2 +1,4 @@
 // file:new-1.txt
-เพิ่มไฟล์ new-1.txt
+เพิ่มไฟล์ที่ new-1.txt
+
+เพิ่ม 1 บรรทัด diff from git102
